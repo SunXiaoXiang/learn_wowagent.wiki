@@ -138,5 +138,4 @@ grading_openai = GradingOpenAI()
 output = grading_openai.run(input_data)
 print(output)
 ```
-
-![[Pasted image 20250114223022.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH3/01.png)
