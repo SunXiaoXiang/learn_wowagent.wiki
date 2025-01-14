@@ -99,8 +99,7 @@ def get_completion(prompt):
 response = get_completion("你是谁？")
 print(response)
 ```
-
-![[Pasted image 20250114220626.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH2/01.png)
 
 智能体需要大量的prompt工程。代码是调用机器能力的工具， Prompt 是调用大模型能力的工具。Prompt 越来越像新时代的编程语言。让我们来学习一下著名的LangGPT。
 
@@ -624,5 +623,5 @@ assistant.start_conversation()
 ```
 
 运行程序，并测试部分例子：
-![[Pasted image 20250114224629.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH2/02.png)
 
