@@ -262,4 +262,4 @@ print(response)
 
 ```
 
-![[Pasted image 20250117004604.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH5/01.png)
