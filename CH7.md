@@ -112,5 +112,4 @@ query = "阿里巴巴2024年的ESG报告主要讲了哪些内容？"
 response = agent.chat(f"请帮我搜索以下内容：{query}")
 print(response)
 ```
-
-![[Pasted image 20250117012953.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH7/01.png)
