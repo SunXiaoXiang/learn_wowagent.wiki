@@ -117,7 +117,7 @@ for text in response.response_gen:
 ```
 
 
-![[Pasted image 20250117010745.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH6/01.png)
 
 我们可以把这个RAG当作一个工具给Agent调用，让它去思考。 先来配置问答工具
 
@@ -162,4 +162,4 @@ pip install faiss-cpu
 ```
 
 
-![[Pasted image 20250117011148.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH6/02.png)
