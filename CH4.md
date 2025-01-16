@@ -169,5 +169,4 @@ response = agent.chat("纽约天气怎么样?")
 ```
 
 可以看到
-
-![[Pasted image 20250117013842.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH4/01.png)
