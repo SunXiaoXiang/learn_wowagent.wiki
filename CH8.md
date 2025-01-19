@@ -301,4 +301,4 @@ do_search_agent()
 ```
 
 执行结果
-![[Pasted image 20250119215658.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH8/01.png)
