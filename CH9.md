@@ -213,4 +213,4 @@ manager_agent(exp_task_pack)
 
 我们将获得类似如下的结果：
 
-![[Pasted image 20250120000110.png]]
+![](https://github.com/SunXiaoXiang/learn_wowagent/blob/main/imgs/CH9/01.png)
